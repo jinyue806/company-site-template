@@ -2,6 +2,9 @@
 
 > 一个面向工业 B2B 领域的企业官网 HTML 模板，适合传感器、自动化配件等制造企业展示型网站。
 
+[![在线预览](https://img.shields.io/badge/在线预览-Live-087344?style=flat-square)](https://jinyue806.github.io/company-site-template/)
+[![MIT](https://img.shields.io/badge/license-MIT-087344?style=flat-square)](LICENSE)
+
 ## 特性
 
 - **纯静态** — 一个 HTML + CSS + JS，开箱即用
