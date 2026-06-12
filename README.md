@@ -2,8 +2,6 @@
 
 > 一个面向工业 B2B 领域的企业官网 HTML 模板，适合传感器、自动化配件等制造企业展示型网站。
 
-![Desktop preview](./_checks/desktop.png)
-
 ## 特性
 
 - **纯静态** — 一个 HTML + CSS + JS，开箱即用
@@ -34,14 +32,6 @@ open index.html
 python -m http.server 4173 --bind 127.0.0.1
 ```
 
-## 预览截图
-
-```bash
-# 安装 Playwright 后
-node render.js          # 视口截图
-node render.js --full   # 全页长图
-```
-
 ## 定制指南
 
 - **品牌色**：修改 `styles.css` 中的 `--green` / `--green-dark` CSS 变量
@@ -57,7 +47,6 @@ company-site/
 ├── index.html        ← 主页面
 ├── styles.css        ← 全部样式
 ├── main.js           ← 导航交互 + 表单演示
-├── render.js         ← 截图工具（可选）
 ├── assets/           ← 产品/场景图片
 ├── LICENSE
 └── README.md
