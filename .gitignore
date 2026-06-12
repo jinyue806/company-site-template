@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Development screenshots
+_checks/
+*.png
+!assets/*.png
+
+# Temp / preview files
+*.tmp
+preview.png
+preview-full.png
+
+# OS
+.DS_Store
+Thumbs.db
